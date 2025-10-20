@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>选中文本即保存</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <h2>选中文本即保存</h2>
+
+    <div class="controls">
+
+      <div class="buttons">
+        <button id="exportBtn">导出为文件</button>
+        <button id="clearBtn">清空记录</button>
+      </div>
+      <div id="status" style="margin-top:6px;color:#333;"></div>
+      <div id="lastDownloadedPath" style="margin-top:6px;font-size:12px;color:#666;"></div>
+    </div>
+
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="搜索文本/标题/URL，按标签搜索用 #标签" />
+    </div>
+    <div id="listContainer">
+      <h3>已记录 <span id="countInfo" style="font-size:12px;color:#666;"></span></h3>
+      <div id="list"></div>
+      <div style="text-align:center;margin-top:6px;">
+        <button id="moreBtn" style="display:none;">更多</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <small>每次选中时会记录时间、标题、URL 和文本。你可以导出为 .txt 文件。</small>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
